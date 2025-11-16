@@ -82,9 +82,25 @@ E: Inches to cm
 
 
 
+#a
+print("Implementation of Lab2.a")
+x = input("Please enter the value of distance in miles that you want to convert to kilometers?")
+kilometers = (float(x) / 1.6)
+print(f"{x} miles = {kilometers} km")
 
 
-miles = input("Please enter the value of distance in miles that you want to convert to kilometers?") #p1, p2
+#b
+print("Implementation of Lab2.b")
+
+
+#c
+print("Implementation of Lab2.c")
+
+
+
+#d
+print("Implementation of Lab2.d")
+
 
 
 
