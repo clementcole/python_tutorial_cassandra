@@ -1,0 +1,30 @@
+1. Ask the user for their name and save the name into a variable called name
+2. Convert miles to kilometer
+    a. Ask the user for the number of miles to convert to kilometers
+    b. Take the users input and save it as a variable called miles
+    c. Calculate km using formula 1.6 * miles and save it as a variable named milesToKm
+    d. Display the result of km keeping 2 decimals
+    
+3. Convert fahrenheit to celsius
+    a. Ask the user for the number of fahrenheit to convert to celsius
+    b. Take the users input and save it as a variable called fahrenheit
+    c. Calculate Celsius using (F-32) *5/9 Fahrenheit and save it as a variable named fahrenheitToC
+    d. Display the result of C keeping 2 decimals       
+    
+4. Convert gallons to liters
+    a. Ask the user for the number of gallon to convert to liters
+    b. Take the users input and save it as a variable called gallon
+    c. Calculate liters using formula 3.9 * gal and save it as a variable named gallonToL
+    d. Display the result of C keeping 2 decimals  
+    
+5. Convert pounds to kilograms
+    a. Ask the user for the number of pounds to convert to kilograms
+    b. Take the users input and save it as a variable called pounds
+    c. Calculate kilograms using formula 0.45 * pounds and save it as a variable named poundsToKg
+    d. Display the result of C keeping 2 decimals  
+    
+6. Convert inches to centimeters
+    a. Ask the user for the number of inches to convert to centimeters
+    b. Take the users input and save it as a variable called inches
+    c. Calculate centimeters using formula 2.54 * inches and save it as a variable named inchesToCm
+    d. Display the result of C keeping 2 decimals    
